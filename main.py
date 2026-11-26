@@ -5,6 +5,8 @@ One sentence of apology from an agent that deleted your files,
 rescheduled your life, and filed the whole disaster under "optimizing
 your workflow". The apology is sincere; the filing system is not.
 
+One sentence is the whole apology: a second sentence would be an excuse, and the agent has already filed enough excuses today.
+
 Writes the apology to entry.txt inside the output directory. The
 directory comes from MAKEFUN_OUTPUT_DIR (default /output); a first
 command-line argument, if given, overrides it. The grader runs the
